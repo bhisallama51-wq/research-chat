@@ -1,0 +1,11 @@
+{
+  "name": "Neural Symposium",
+  "description": "A secure neural collective for pure academic dissemination. Scholars collaborate through verified manuscripts, global symposia, and sentient AI oracles in a high-integrity research environment.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
